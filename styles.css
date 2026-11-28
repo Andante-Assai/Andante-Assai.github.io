@@ -1034,6 +1034,15 @@ input:focus-visible {
   opacity: 0.58;
 }
 
+.note-comments {
+  width: min(100%, 860px);
+  margin: 64px auto 0;
+  padding: 0 30px;
+}
+.note-comments h2 { margin: 0 0 12px; font-size: 1.4rem; }
+.note-comments p { color: var(--muted); font-size: 0.9rem; }
+.note-comments .utterances { max-width: 100%; }
+
 .article-page {
   max-width: 1200px;
   padding: clamp(32px, 4vw, 52px) 0 150px;
