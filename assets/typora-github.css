@@ -206,6 +206,16 @@
   display: block;
 }
 
+.markdown-body img[src*="einstein-solovine.png"] {
+  filter: grayscale(1) contrast(1.12) brightness(1.12);
+  mix-blend-mode: multiply;
+}
+
+[data-theme="dark"] .markdown-body img[src*="einstein-solovine.png"] {
+  filter: grayscale(1) contrast(1.12) brightness(1.12) invert(1);
+  mix-blend-mode: screen;
+}
+
 .markdown-body mjx-container,
 .markdown-body mjx-container * {
   box-sizing: content-box;
