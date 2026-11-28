@@ -1044,13 +1044,17 @@ input:focus-visible {
   margin: 0 0 12px;
   font-family: var(--display);
   font-size: clamp(1.8rem, 3vw, 2.4rem);
-  font-weight: 450 !important;
+  font-weight: 700 !important;
   letter-spacing: 0;
   line-height: 1.2;
   text-align: left;
 }
 .note-comments p { color: var(--muted); font-size: 0.9rem; }
-.note-comments .utterances { max-width: 100%; }
+.note-comments .utterances {
+  max-width: 100%;
+  margin-top: -53px;
+  clip-path: inset(53px 0 0);
+}
 
 @media (min-width: 1400px) {
   .note-comments { width: min(100%, 1024px); }
