@@ -3,7 +3,6 @@ layout: note
 title: "论未来的理论物理科研形态与理论物理科研的本质 On the Future of Theoretical Physics Research and Its Essential Nature"
 title_zh: "论未来的理论物理科研形态与理论物理科研的本质"
 title_en: "On the Future of Theoretical Physics Research and Its Essential Nature"
-title_centered: true
 title_zh_lines:
   - "论未来的理论物理科研形态"
   - "与理论物理科研的本质"
