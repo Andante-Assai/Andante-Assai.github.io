@@ -1,8 +1,8 @@
 ---
 layout: note
-title: "尺度相对性与高可能性的基础科学突破 Scale Relativity and the Strong Prospect of a Breakthrough in Fundamental Science"
-title_zh: "尺度相对性与高可能性的基础科学突破"
-title_en: "Scale Relativity and the Strong Prospect of a Breakthrough in Fundamental Science"
+title: "理解尺度相对性 Understanding Scale Relativity"
+title_zh: "理解尺度相对性"
+title_en: "Understanding Scale Relativity"
 date: 2026-11-12 12:00:00 +0800
 excerpt: "这只是一个模糊的研究笔记，介绍我的心路历程。严格构造与论文已经写好，请查看开头链接。"
 keywords:
