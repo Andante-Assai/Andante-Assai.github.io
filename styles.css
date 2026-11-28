@@ -1038,10 +1038,31 @@ input:focus-visible {
   width: min(100%, 860px);
   margin: 64px auto 0;
   padding: 0 30px;
+  text-align: left;
 }
-.note-comments h2 { margin: 0 0 12px; font-size: 1.4rem; }
+.note-comments h2 {
+  margin: 0 0 12px;
+  font-family: var(--display);
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 450 !important;
+  letter-spacing: 0;
+  line-height: 1.2;
+  text-align: left;
+}
 .note-comments p { color: var(--muted); font-size: 0.9rem; }
 .note-comments .utterances { max-width: 100%; }
+
+@media (min-width: 1400px) {
+  .note-comments { width: min(100%, 1024px); }
+}
+
+@media (min-width: 1800px) {
+  .note-comments { width: min(100%, 1200px); }
+}
+
+@media (max-width: 560px) {
+  .note-comments { padding-right: 0; padding-left: 0; }
+}
 
 .article-page {
   max-width: 1200px;
