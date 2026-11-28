@@ -1078,6 +1078,18 @@ input:focus-visible {
   font-family: var(--sans);
 }
 
+.article-title-centered {
+  text-align: center;
+}
+
+.article-title .title-line {
+  display: block;
+}
+
+.article-title-centered .title-en {
+  margin-top: 0.24em;
+}
+
 .article-body {
   max-width: none;
   margin: 0 auto;

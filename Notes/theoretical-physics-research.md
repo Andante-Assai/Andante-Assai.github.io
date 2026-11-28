@@ -3,6 +3,10 @@ layout: note
 title: "论未来的理论物理科研形态与理论物理科研的本质 On the Future of Theoretical Physics Research and Its Essential Nature"
 title_zh: "论未来的理论物理科研形态与理论物理科研的本质"
 title_en: "On the Future of Theoretical Physics Research and Its Essential Nature"
+title_centered: true
+title_zh_lines:
+  - "论未来的理论物理科研形态"
+  - "与理论物理科研的本质"
 date: 2026-11-28 06:52:42 -0800
 excerpt: "从爱因斯坦致索洛文的信出发，讨论物理学中的直觉跳跃、理论统一与不可区分性。"
 keywords:
@@ -48,4 +52,6 @@ permalink: /Notes/theoretical-physics-research/
 **不可分辨者的同一性原理（Identity of Indiscernibles）**，由莱布尼茨提出。
 
 当然这个多视角带来的逻辑跳变，还涉及一个额外的哲学问题：认识论上的不可区分性，在什么条件下能够上升为本体论上的同一性？等待后人解答吧。
+
+未来，只会向下正向推导的人必然被AI淘汰，因为AI在逻辑推导已经无敌，而逆向仍然做不到爱因斯坦的”电梯时刻“逻辑跳变” ，AI的工作更多会变为验证。
 
