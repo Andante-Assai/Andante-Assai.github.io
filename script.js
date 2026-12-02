@@ -68,6 +68,16 @@ function emphasizeChinese(rootNode) {
 
 document.querySelectorAll(".article-title, .post-title").forEach(emphasizeChinese);
 
+document.querySelectorAll(".markdown-body table").forEach(table => {
+  const scrollArea = document.createElement("div");
+  scrollArea.className = "table-scroll";
+  scrollArea.tabIndex = 0;
+  scrollArea.setAttribute("role", "region");
+  scrollArea.setAttribute("aria-label", "Scrollable table");
+  table.before(scrollArea);
+  scrollArea.appendChild(table);
+});
+
 const calendarIcon = `
   <svg viewBox="0 0 24 24" aria-hidden="true">
     <path d="M7 3v3M17 3v3M4.5 9h15M6 5h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/>

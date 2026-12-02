@@ -157,6 +157,19 @@
   word-break: normal;
 }
 
+.markdown-body .table-scroll {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0.8em 0;
+  overflow-x: auto;
+}
+
+.markdown-body .table-scroll table {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
 .markdown-body table tr {
   margin: 0;
   padding: 0;
