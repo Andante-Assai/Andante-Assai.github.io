@@ -17,9 +17,8 @@
         displayMath: [["$$", "$$"], ["\\[", "\\]"]],
         processEscapes: true
       },
-      svg: {
+      chtml: {
         scale: 1,
-        fontCache: "local",
         mtextInheritFont: true,
         displayAlign: "center"
       },
@@ -30,7 +29,7 @@
       }
     };
   </script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js" defer></script>
   <script src="{{ '/script.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </head>
 <body data-depth="root">

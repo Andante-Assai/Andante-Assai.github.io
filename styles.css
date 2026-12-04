@@ -38,7 +38,8 @@
   color-scheme: dark;
 }
 
-* {
+/* MathJax sets box sizing on its own layout elements. */
+*:where(:not(mjx-container, mjx-container *)) {
   box-sizing: border-box;
 }
 
@@ -1395,7 +1396,7 @@ input:focus-visible {
 }
 
 /* The site is intentionally bold except the wordmark and note titles. */
-body * {
+body *:where(:not(mjx-container, mjx-container *)) {
   font-weight: 700 !important;
 }
 
@@ -1423,11 +1424,6 @@ body * {
 .markdown-body h1,
 .markdown-body h3 {
   font-weight: 700 !important;
-}
-
-.markdown-body .MathJax,
-.markdown-body .MathJax * {
-  font-weight: 400 !important;
 }
 
 .cjk-strong {
